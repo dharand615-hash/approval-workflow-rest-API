@@ -1,0 +1,1 @@
+Place the original users.json and requests.json Extended JSON arrays here before importing. They were referenced by the supplied guide but were not attached/included in the supplied text, so no replacement dataset has been invented.

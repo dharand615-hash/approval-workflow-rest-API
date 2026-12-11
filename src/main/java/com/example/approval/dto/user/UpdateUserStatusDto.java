@@ -1,0 +1,3 @@
+package com.example.approval.dto.user;
+import jakarta.validation.constraints.NotNull;
+public record UpdateUserStatusDto(@NotNull Boolean active) {}
